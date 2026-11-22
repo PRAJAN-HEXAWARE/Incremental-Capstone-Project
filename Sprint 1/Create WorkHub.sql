@@ -1,0 +1,11 @@
+
+IF DB_ID(N'WorkHubDB') IS NULL
+BEGIN
+    CREATE DATABASE WorkHubDB;
+END
+GO
+
+USE WorkHubDB;
+GO
+
+SELECT DB_NAME() AS CurrentDatabase;
